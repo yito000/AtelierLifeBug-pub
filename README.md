@@ -1,5 +1,7 @@
 # AtelierLifeBug
 
+https://github.com/yito000/AtelierLifeBug-pub/releases/tag/release
+
 AtelierLifeBug は Unreal Engine 5.7 を使った映像制作・映像内ゲーム撮影用プロジェクトです。
 
 UE5 上で動くシンプルなゲームプレイ、フェーズ切り替え、HUD/Input 切り替え、Cinematic Capture による撮影プロファイル管理を組み合わせ、映像素材やゲーム画面内の演出ショットを作るための作業場として構成しています。
